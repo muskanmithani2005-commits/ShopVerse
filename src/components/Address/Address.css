@@ -1,0 +1,57 @@
+.address-box{
+
+    width:400px;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+
+.address-box h2{
+
+    text-align:center;
+
+}
+
+
+.address-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+}
+
+
+
+.address-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#2874f0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}

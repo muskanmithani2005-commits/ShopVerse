@@ -1,0 +1,222 @@
+.product-details {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: flex;
+  gap: 50px;
+  padding: 20px;
+}
+
+.product-image {
+  flex: 1;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.category {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.product-info h2 {
+  color: #2874f0;
+  margin-bottom: 15px;
+}
+
+.description {
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.cart-btn,
+.buy-btn {
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.cart-btn {
+  background: #2874f0;
+  color: white;
+}
+
+.buy-btn {
+  background: #fb641b;
+  color: white;
+}
+
+.cart-btn:hover {
+  background: #1558c0;
+}
+
+.buy-btn:hover {
+  background: #e85b16;
+}   
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wishlist-icon {
+  width: 45px;
+  height: 45px;
+  
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  font-size: 22px;
+  color: #bbb;   /* Light gray = looks like white heart */
+}
+
+
+
+.wishlist-icon.active {
+  background: white;
+  border-color: #ff3b5c;
+  color: #ff3b5c;
+}
+.cart-btn,
+.buy-btn {
+  margin-top: 20px;
+}
+.quantity-section {
+  margin: 25px 0;
+}
+
+.quantity-section h3 {
+  margin-bottom: 10px;
+}
+
+.quantity-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity-box button {
+  width: 40px;
+  height: 40px;
+  border: none;
+ 
+  color: black;
+  font-size: 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.quantity-box span {
+  font-size: 20px;
+  font-weight: bold;
+  min-width: 30px;
+  text-align: center;
+}
+.specifications {
+  margin-top: 35px;
+  border-top: 1px solid #ddd;
+  padding-top: 25px;
+}
+
+.specifications h3 {
+  margin-bottom: 18px;
+  color: #333;
+}
+
+.specifications table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.specifications td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.specifications td:first-child {
+  width: 180px;
+  font-weight: 600;
+  color: #555;
+}
+.related-products {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.related-products h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.related-link {
+  text-decoration: none;
+  color: inherit;
+}
+.reviews{
+    max-width:1200px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.reviews h2{
+    font-size:30px;
+    margin-bottom:25px;
+    color:#222;
+}
+
+.review-card{
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,.05);
+}
+
+.review-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.review-header h4{
+    margin:0;
+}
+
+.review-header span{
+    color:#f5a623;
+    font-size:18px;
+}
+
+.review-card p{
+    color:#555;
+    line-height:1.7;
+}

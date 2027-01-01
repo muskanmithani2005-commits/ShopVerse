@@ -1,0 +1,62 @@
+.categories {
+
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  overflow-x: auto;
+
+}
+
+
+.categories button {
+
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: #f1f1f1;
+  cursor: pointer;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: 0.3s;
+
+}
+
+
+.categories button:hover {
+
+  background: #2874f0;
+  color: white;
+
+}
+
+
+.categories .active {
+
+  background: #2874f0;
+  color: white;
+
+}
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+@media (max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}

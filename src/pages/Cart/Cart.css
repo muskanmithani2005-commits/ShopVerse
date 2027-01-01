@@ -1,0 +1,545 @@
+/* =========================
+   Shopping Cart Container
+========================= */
+
+.cart-container {
+
+  max-width:1300px;
+
+  margin:40px auto;
+
+  padding:20px;
+
+}
+
+
+.cart-title {
+
+  text-align:center;
+
+  font-size:40px;
+
+  margin-bottom:35px;
+
+  color:#222;
+
+}
+
+
+.empty-cart {
+
+  text-align:center;
+
+  color:gray;
+
+  margin-top:80px;
+
+  font-size:25px;
+
+}
+
+
+
+/* =========================
+   Cart Layout
+========================= */
+
+
+.cart-layout {
+
+  display:flex;
+
+  gap:30px;
+
+  align-items:flex-start;
+
+}
+
+
+
+.cart-products {
+
+  flex:3;
+
+}
+
+
+
+.order-summary {
+
+  flex:1;
+
+}
+
+
+
+
+
+/* =========================
+   Product Card
+========================= */
+
+
+.cart-card {
+
+
+  display:flex;
+
+  align-items:center;
+
+  gap:25px;
+
+  background:white;
+
+  border-radius:18px;
+
+  padding:20px;
+
+  margin-bottom:25px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.08);
+
+
+  transition:0.3s;
+
+
+}
+
+
+
+.cart-card:hover {
+
+  transform:translateY(-5px);
+
+  box-shadow:
+  0 15px 35px rgba(0,0,0,0.15);
+
+}
+
+
+
+
+
+.cart-image {
+
+
+  width:180px;
+
+  height:180px;
+
+  object-fit:contain;
+
+  border-radius:12px;
+
+  background:#f7f7f7;
+
+  padding:10px;
+
+
+}
+
+
+
+
+.cart-info {
+
+  flex:1;
+
+}
+
+
+
+
+.cart-info h2 {
+
+
+  font-size:28px;
+
+  margin-bottom:10px;
+
+  color:#222;
+
+
+}
+
+
+
+.category {
+
+
+  color:#777;
+
+  font-size:17px;
+
+  margin-bottom:12px;
+
+
+}
+
+
+
+
+.cart-price {
+
+
+  color:#111;
+
+  font-size:28px;
+
+  font-weight:500;
+
+  margin-bottom:15px;
+
+
+}
+
+
+
+
+.item-total {
+
+
+  margin-top:10px;
+
+  color:#555;
+
+  font-size:16px;
+
+
+}
+
+
+
+
+
+/* =========================
+   Quantity Box
+========================= */
+
+
+.qty-box {
+
+
+  display:flex;
+
+  align-items:center;
+
+  gap:18px;
+
+  margin:20px 0;
+
+
+}
+
+
+
+.qty-box button {
+
+
+  width:38px;
+
+  height:38px;
+
+  border:1px solid #ccc;
+
+  background:white;
+
+  color:#222;
+
+  font-size:24px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+
+}
+
+
+
+.qty-box button:hover {
+
+
+  background:#2874f0;
+
+  color:white;
+
+  border-color:#2874f0;
+
+
+}
+
+
+
+
+.qty-box span {
+
+
+  font-size:22px;
+
+  font-weight:bold;
+
+  width:35px;
+
+  text-align:center;
+
+
+}
+
+
+
+
+
+/* =========================
+   Remove Button
+========================= */
+
+
+.remove-btn {
+
+
+  border:none;
+
+  background:#ff4d4d;
+
+  color:white;
+
+  padding:12px 22px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  transition:.3s;
+
+
+}
+
+
+
+.remove-btn:hover {
+
+
+  background:#d63031;
+
+  transform:scale(1.05);
+
+
+}
+
+
+
+
+/* =========================
+   Order Summary
+========================= */
+
+
+.order-summary {
+
+
+  background:white;
+
+  border-radius:18px;
+
+  padding:25px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.08);
+
+
+  position:sticky;
+
+  top:95px;
+
+
+}
+
+
+
+
+.order-summary h2 {
+
+
+  text-align:center;
+
+  margin-bottom:25px;
+
+  font-size:26px;
+
+
+}
+
+
+
+
+.summary-row {
+
+
+  display:flex;
+
+  justify-content:space-between;
+
+  margin:18px 0;
+
+  font-size:18px;
+
+
+}
+
+
+
+.total {
+
+
+  border-top:2px solid #eee;
+
+  padding-top:20px;
+
+  font-size:24px;
+
+  font-weight:bold;
+
+
+}
+
+
+
+
+.free {
+
+
+  color:green;
+
+  font-weight:bold;
+
+
+}
+
+
+
+
+
+/* =========================
+   Checkout Button
+========================= */
+
+
+.checkout-btn {
+
+
+  width:100%;
+
+  margin-top:30px;
+
+  padding:16px;
+
+
+  border:none;
+
+
+  background:#00b894;
+
+
+  color:white;
+
+
+  font-size:19px;
+
+
+  font-weight:bold;
+
+
+  border-radius:10px;
+
+
+  cursor:pointer;
+
+
+  transition:.3s;
+
+
+}
+
+
+
+.checkout-btn:hover {
+
+
+  background:#009d7e;
+
+  transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+
+@media(max-width:900px){
+
+
+.cart-layout{
+
+  flex-direction:column;
+
+}
+
+
+
+.order-summary{
+
+  width:100%;
+
+  position:static;
+
+}
+
+
+
+.cart-card{
+
+
+  flex-direction:column;
+
+  text-align:center;
+
+
+}
+
+
+
+.cart-image{
+
+
+  width:150px;
+
+  height:150px;
+
+
+}
+
+
+
+.qty-box{
+
+
+  justify-content:center;
+
+
+}
+
+
+
+}
